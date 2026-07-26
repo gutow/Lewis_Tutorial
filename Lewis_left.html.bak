@@ -1,0 +1,295 @@
+<!DOCTYPE html PUBLIC "-//w3c//dtd html">
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=windows-1252">
+
+<title>Dr Gutow's Lewis Structure Tutorial</title>
+
+<style type="text/css">
+.example {
+  color: blue;
+  text-decoration: underline;
+  cursor: pointer;
+  cursor: hand;
+}
+.popdiv {
+  display: inherit;
+  position: fixed;
+  top: 5%;
+  left: 5%;
+  width: 90%;
+  height: 90%;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 10px;
+  border-color: black;
+  background-color: white;
+}
+.close-icon {
+  float: right;
+  border-radius: 10px;
+}
+.hidden {
+  display: none;
+}
+.visible {
+  display: inherit;
+}
+</style>
+<script type="text/javascript">
+  function popupanswer(target){
+    var div = document.getElementById('answer')
+    innerstr ='<iframe style="width:100%;height:90%;margin-top:18px;position: absolute;border-top: solid;border-bottom: solid;" frameborder="0" src="'+target+'"/>';
+    div.innerHTML+=innerstr;
+    showdiv('answer');
+  }
+  function hidediv(divID){
+   var div= document.getElementById(divID);
+   divclass = div.getAttribute('class');
+   update = divclass.replace('visible','hidden');
+   div.setAttribute("class",update);
+  }
+  function showdiv(divID){
+    var div= document.getElementById(divID);
+    divclass = div.getAttribute('class');
+    update = divclass.replace('hidden','visible');
+    div.setAttribute("class",update);
+}
+</script>
+
+</head>
+  <body style="                 color: rgb(0, 0, 0); background-color: rgb(255, 255,
+    204);" vlink="#551a8b" alink="#0000ff" link="#0000ff">
+    <x-sas-window top="66" bottom="624" left="8" right="538"></x-sas-window>
+    <!-- UWO-CRAWLER OWNER:   J. H. Gutow--><!-- UWO-CRAWLER EMAIL: gutow@uwosh.edu--><!-- UWO-CRAWLER UPDATED: 2017-06-15-->
+  
+<div class="popdiv hidden" id="answer"><button class="close-icon" onclick="hidediv('answer')">X</button></div>
+
+<div class="intro"><p>To draw a Lewis Structure follow the steps below. At each step
+    a few molecules you can try are listed. Clicking on the
+    highlighted
+    molecular formulas will display a popup showing what you should have for each
+    molecule at each step. Try it yourself and then check as you go along.
+    After you have mastered this there are also some <a href="#Quick_Rules">quick
+    rules </a>which can be used for some of the atoms in the periodic
+    table.
+    </p>
+    <p>There are a lot of web sites with descriptions of how to draw Lewis
+    structures. You might find their explanations or methods
+    helpful
+    as well. Here are some links in no particular order:
+    <a target="_blank" href="http://www.science.uwaterloo.ca/%7Ecchieh/cact/c120/dotstruc.html">Univ of
+      Waterloo</a>, <a target="_blank" href="http://www.stolaf.edu/depts/chemistry/courses/toolkits/121/js/lewis/">St. Olaf
+      College</a>. You can find other links by doing a <a target="_blank" href="http://www.google.com/">Google</a> search
+    for "Lewis Structures".</p>
+    </div>
+
+<div class="steps"><ol>
+    <li>Count the total number of valence electrons using the <a href="http://www.webelements.com" target="noframes">periodic
+      table</a> as a guide. Remember that for the <b>main group
+      elements</b>
+    the number of electrons contributed by each atom can be determined
+    from  the group the element is in. For groups 1 (1A) and 2 (2A) the
+    number of valence electrons equals the group number. For groups 13
+    (3A) - 18 (8A) the number of valence electrons is the number of the group
+    minus
+    10.
+    <table style="width: 90%;" cols="4">
+      <tbody>
+        <tr>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('CH4_1.html')">CH<sub>4</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('CF2CL2_1.html')">CF<sub>2</sub>Cl<sub>2</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('SO2_1.html')">SO<sub>2</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('O3_1.html')">O<sub>3</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('PO4_1.html')">PO<sub>4</sub><sup>3-</sup></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('H2SO4_1.html')">H<sub>2</sub>SO<sub>4</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('NO_1.html')">NO</span></td>
+        </tr>
+      </tbody>
+    </table>
+    </li>
+    <li>Next draw single bonds from each of the outer atoms to the central
+    atom in the molecule (in the examples below the central atom is in
+    <b>boldface type</b>). The central atom is usually the atom with the
+    lowest electron affinity. However, it is sometimes difficult to tell
+    without additional information. Subtract two electrons from the total
+    number of electrons for each bond you have made. This tells you how
+    many electrons you have left to use elsewhere.
+    <table style="width: 90%;" cols="4">
+      <tbody>
+        <tr>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('CH4_2.html')"><b>C</b>H<sub>4</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('CF2CL2_2.html')"><b>C</b>F<sub>2</sub>Cl<sub>2</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('SO2_2.html')"><b>S</b>O<sub>2</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('O3_2.html')">O<sub>3</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('PO4_2.html')"><span style="font-weight: bold;">P</span>O<sub>4</sub><sup>3-</sup></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('H2SO4_2.html')">H<sub>2</sub><span style="font-weight: bold;">S</span>O<sub>4</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('NO_2.html')">NO</span></td>
+        </tr>
+      </tbody>
+    </table>
+    </li>
+    <li>Remembering that each bond counts as two electrons, put electrons
+    on the outer atoms to give each atom a total of eight (an octet).
+    Remember that H (hydrogen) only needs two electrons and B (boron) often only
+    takes six electrons. Keep track of how many electrons you are
+    using. If you run out of electrons before filling the outer atoms' octets,
+    stop.
+    <table style="width: 90%;" cols="4">
+      <tbody>
+        <tr>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('CH4_3.html')">CH<sub>4</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('CF2CL2_3.html')">CF<sub>2</sub>Cl<sub>2</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('SO2_3.html')">SO<sub>2</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('O3_3.html')">O<sub>3</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('PO4_3.html')">PO<sub>4</sub><sup>3-</sup></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('H2SO4_3.html')">H<sub>2</sub>SO<sub>4</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('NO_3.html')">NO</span></td>
+        </tr>
+      </tbody>
+    </table>
+    </li>
+    <li>Any electrons that were not used up in step 3 should be put on
+    the central atom. You should now have no unused valence electrons.
+    <table style="width: 90%;" cols="4">
+      <tbody>
+        <tr>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('CH4_4.html')">CH<sub>4</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('CF2CL2_4.html')">CF<sub>2</sub>Cl<sub>2</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('SO2_4.html')">SO<sub>2</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('O3_4.html')">O<sub>3</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('PO4_4.html')">PO<sub>4</sub><sup>3-</sup></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('H2SO4_4.html')">H<sub>2</sub>SO<sub>4</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('NO_4.html')">NO</span></td>
+        </tr>
+      </tbody>
+    </table>
+    </li>
+    <li>If any atoms do not have octets, make multiple bonds (double and
+    triple)by sharing electron pairs from atoms that do have octets.
+    <table style="width: 90%;" cols="4">
+      <tbody>
+        <tr>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('CH4_5.html')">CH<sub>4</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('CF2CL2_5.html')">CF<sub>2</sub>Cl<sub>2</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('SO2_5.html')">SO<sub>2</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('O3_5.html')">O<sub>3</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('PO4_5.html')">PO<sub>4</sub><sup>3-</sup></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('H2SO4_5.html')">H<sub>2</sub>SO<sub>4</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('NO_5.html')">NO</span></td>
+        </tr>
+      </tbody>
+    </table>
+    </li>
+    <li>Look for resonance structures. If you have made multiple
+    bonds or have odd electron species where all the atoms cannot have octets,
+    there may be more than one way to arrange the multiple bonds or place the
+    odd electron. If so, the molecule is better modelled as an average
+    of all the possible structures.
+    <table style="width: 90%;" cols="4">
+      <tbody>
+        <tr>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('CH4_6.html')">CH<sub>4</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('CF2CL2_6.html')">CF<sub>2</sub>Cl<sub>2</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('SO2_6.html')">SO<sub>2</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('O3_6.html')">O<sub>3</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('PO4_6.html')">PO<sub>4</sub><sup>3-</sup></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('H2SO4_6.html')">H<sub>2</sub>SO<sub>4</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('NO_6.html')">NO</span></td>
+        </tr>
+      </tbody>
+    </table>
+    </li>
+    <li>Use formal charge to pick the resonance structure likely to
+    contribute the most to the structure. (Formal charge) = (number of
+    valence electrons atom starts with) - (number of electrons assigned
+    to the atom). (Number electrons assigned to atom) = (number of
+    non-bonding electrons) + 1/2(number of bonding electrons). Do
+    this calculation for each atom in each resonance structure.
+    Resonance structures with formal charges closest to zero are lower
+    energy. Negative formal charges on the more electronegative
+    atoms are also preferred.
+    <table style="width: 90%;" cols="4">
+      <tbody>
+        <tr>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('CH4_7.html')">CH<sub>4</sub></span></td>
+          <td style="width: 14%;">CF<sub>2</sub>Cl<sub>2</sub></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('SO2_7.html')">SO<sub>2</sub></span></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('O3_7.html')">O<sub>3</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('PO4_7.html')">PO<sub>4</sub><sup>3-</sup></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('H2SO4_7.html')">H<sub>2</sub>SO<sub>4</sub></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('NO_7.html')">NO</span></td>
+        </tr>
+      </tbody>
+    </table>
+    </li>
+    <li>If the central atom is from row 3 of the periodic table or
+    below, check for additional resonance structures where the central
+    atom has more than 8 electrons (expanded octet). Sometimes these
+    resonance structures produce better formal charges. This is
+    most commonly encountered with compounds of S and P.
+    <table style="width: 90%;" cols="4">
+      <tbody>
+        <tr>
+          <td style="width: 14%;">CH<sub>4</sub></td>
+          <td style="width: 14%;">CF<sub>2</sub>Cl<sub>2</sub></td>
+          <td style="width: 14%;"><span class="example" onclick="popupanswer('SO2_8.html')">SO<sub>2</sub></span></td>
+          <td style="width: 14%;">O<sub>3</sub></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('PO4_8.html')">PO<sub>4</sub><sup>3-</sup></span></td>
+          <td style="vertical-align: top; width: 14%;"><span class="example" onclick="popupanswer('H2SO4_8.html')">H<sub>2</sub>SO<sub>4</sub></span></td>
+          <td style="vertical-align: top; width: 14%;">NO</td>
+        </tr>
+      </tbody>
+    </table>
+  </li></ol></div>
+    
+<p>****<a name="Quick_Rules"></a>Quick rules which work well for
+      some period two atoms (H, C, N,
+      O, F) and the halogens (group 17) most of the time.******* <br>
+      <table cols="3" width="100%" border="1">
+        <tbody>
+          <tr>
+            <td>Atom</td>
+            <td>Number of Bonds</td>
+            <td>Lewis Cartoon</td>
+          </tr>
+          <tr>
+            <td>H</td>
+            <td>1</td>
+            <td>H-</td>
+          </tr>
+          <tr>
+            <td>C</td>
+            <td>4</td>
+            <td><img src="C.gif" width="35" border="0" height="38"></td>
+          </tr>
+          <tr>
+            <td>N</td>
+            <td>3</td>
+            <td><img src="N.gif" width="36" border="0" height="32"></td>
+          </tr>
+          <tr>
+            <td>O</td>
+            <td>2</td>
+            <td><img src="O.gif" width="48" border="0" height="34"></td>
+          </tr>
+          <tr>
+            <td>F (same for other halogens)</td>
+            <td>1</td>
+            <td><img src="F.gif" width="36" border="0" height="34"></td>
+          </tr>
+        </tbody>
+      </table>
+    </p>
+
+<hr width="100%">
+    
+<center><a href="http://www.uwosh.edu/chemistry" target="_top">Chemistry
+        Department Home Page</a> | <a href="http://www.uwosh.edu/" target="_top">UWO Home Page</a> | <a href="http://www.uwosh.edu/facstaff/gutow" target="_top">Dr.
+        Gutow's Home Page</a> <br>
+      E-Mail any questions or comments to <a href="mailto:gutow@uwosh.edu">gutow@uwosh.edu</a></center>
+
+<hr>Last updated: June 15, 2017<br>
+
+    Expires: ---
+
+</body></html>
