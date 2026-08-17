@@ -1,67 +1,4 @@
-<!DOCTYPE html PUBLIC "-//w3c//dtd html">
-<html><head>
-<meta http-equiv="content-type" content="text/html; charset=windows-1252">
 
-<title>Dr Gutow's Lewis Structure Tutorial</title>
-
-<style type="text/css">
-.example {
-  color: blue;
-  text-decoration: underline;
-  cursor: pointer;
-  cursor: hand;
-}
-.popdiv {
-  display: inherit;
-  position: fixed;
-  top: 5%;
-  left: 5%;
-  width: 90%;
-  height: 90%;
-  border-width: 1px;
-  border-style: solid;
-  border-radius: 10px;
-  border-color: black;
-  background-color: white;
-}
-.close-icon {
-  float: right;
-  border-radius: 10px;
-}
-.hidden {
-  display: none;
-}
-.visible {
-  display: inherit;
-}
-</style>
-<script type="text/javascript">
-  function popupanswer(target){
-    var div = document.getElementById('answer')
-    innerstr ='<iframe style="width:100%;height:90%;margin-top:18px;position: absolute;border-top: solid;border-bottom: solid;" frameborder="0" src="'+target+'"/>';
-    div.innerHTML+=innerstr;
-    showdiv('answer');
-  }
-  function hidediv(divID){
-   var div= document.getElementById(divID);
-   divclass = div.getAttribute('class');
-   update = divclass.replace('visible','hidden');
-   div.setAttribute("class",update);
-  }
-  function showdiv(divID){
-    var div= document.getElementById(divID);
-    divclass = div.getAttribute('class');
-    update = divclass.replace('hidden','visible');
-    div.setAttribute("class",update);
-}
-</script>
-
-</head>
-  <body style="                 color: rgb(0, 0, 0); background-color: rgb(255, 255,
-    204);" vlink="#551a8b" alink="#0000ff" link="#0000ff">
-    <x-sas-window top="66" bottom="624" left="8" right="538"></x-sas-window>
-    <!-- UWO-CRAWLER OWNER:   J. H. Gutow--><!-- UWO-CRAWLER EMAIL: gutow@uwosh.edu--><!-- UWO-CRAWLER UPDATED: 2017-06-15-->
-  
 <div class="popdiv hidden" id="answer"><button class="close-icon" onclick="hidediv('answer')">X</button></div>
 
 <div class="intro"><p>To draw a Lewis Structure follow the steps below. At each step
@@ -286,5 +223,3 @@
 <hr>Last updated: October 2022<br>
 
     Expires: ---
-
-</body></html>

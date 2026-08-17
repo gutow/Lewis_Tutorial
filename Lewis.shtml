@@ -1,6 +1,8 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 5.0 //EN">
-<html><head>
-<title>Dr. Gutow's Lewis Structure Tutorial</title>
+<html>
+<head>
+    <title>Dr. Gutow's Lewis Structure Tutorial</title>
+    <link rel="stylesheet" type="text/css" href="Lewis_Tutorial.css"/>
 </head>
 <body>
 <!--#include virtual="Lewis_Tutorial_Header.html"-->
