@@ -106,3 +106,22 @@ body {
 .visible {
   display: inherit;
 }
+.steps table {
+  width: 90%;
+}
+.steps td {
+  width: 14%;
+}
+#Quick_Rules{
+  font-weight: bold;
+}
+#Quick_Rules_Table{
+  border-style: groove;
+  border-color: black;
+  border-collapse: collapse;
+  width: 95%;
+}
+#Quick_Rules_Table td{
+  border-color:black;
+  border-style: groove;
+}
