@@ -1,8 +1,8 @@
 
 function popupanswer(target){
-    let div = document.getElementById('answer')
+    let div = document.getElementById('answer-body')
     innerstr ='<iframe style="width:100%;height:90%;margin-top:18px;position: absolute;border-top: solid;border-bottom: solid;" frameborder="0" src="'+target+'"/>';
-    div.innerHTML+=innerstr;
+    div.innerHTML=innerstr;
     showdiv('answer');
 }
 function hidediv(divID){

@@ -7,5 +7,8 @@
 <body>
 <!--#include virtual="Lewis_Tutorial_Header.html"-->
 <!--#include virtual="Lewis_left.html"-->
+<hr>
+<!--#include virtual="Lewis_maintainer.html"-->
+<!--#include virtual="Lewis_updated.html"-->
 </body>
 </html>
