@@ -1,7 +1,7 @@
 
 function popupanswer(target){
     let div = document.getElementById('answer-body')
-    const innerstr ='<iframe style="width:100%;height:90%;margin-top:18px;position: absolute;border-top: solid;border-bottom: solid;" src="'+target+'"/>';
+    const innerstr ='<iframe src="'+target+'"/>';
     div.innerHTML=innerstr;
     showdiv('answer');
 }
