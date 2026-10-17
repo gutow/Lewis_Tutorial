@@ -1,3 +1,5 @@
+# [Click to view the Tutorial at Dr. Gutow's website](https://cms.gutow.uwosh.edu/gutow/Lewis_Tutorial/Lewis.shtml)
+# Everthing below is for those who wish to set the tutorial up on a webserver they control.
 # Server Config info
 1. This directory must have the option set to `IncludesNoExec`. With Apache2
    I was having trouble getting this recognized in the `.htaccess` file. It
